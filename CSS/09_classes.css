@@ -1,0 +1,78 @@
+body{
+    background-color: antiquewhite;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    font-family: "Google Sans Flex", sans-serif;
+}
+
+.titulo{
+    color:#163986 ;
+    text-align: center;
+    font-size: 35px;
+}
+
+.subtitulo{
+    color: rgb(30, 75, 117);
+    text-align: center;
+    font-size: 25px;
+}
+
+.texto-apresentação{
+    text-align: center;
+}
+
+
+.cabecalho{
+    background-color: rgb(132, 191, 230);
+    text-align: center;
+}
+
+
+.menu{
+    text-align: center;
+}
+
+
+.secao{
+    text-align: center;
+    color: rgb(3, 5, 121);
+    font-size: 30px;
+}
+
+.card{
+    background-color: rgb(157, 186, 206);
+    width:300px;
+}
+
+
+.card-titulo{
+    text-align: center;
+    font-size: 25px ;
+    color: #163986;
+}
+
+
+.card-discricao{
+    text-align: left;
+    font-size: 13px;
+}
+
+
+.card-preco{
+    text-align: left;
+    font-size: 20px;
+    color: rgb(8, 8, 58);
+}
+
+
+.card-rodape{
+    text-align:center;
+
+}
+
+.card-botao{
+    background-color: rgb(163, 186, 228);
+    color:rgb(7, 32, 41)
+}

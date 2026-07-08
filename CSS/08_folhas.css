@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+body{ /*tudo que coloca no body é aplicado*/
+    background-color: rgb(207, 179, 221);
+    
+font-family: Bodoni Moda
+;
+}
+
+
+
+H1{
+    color:rgb(17, 78, 192);
+    text-align: center;
+}
+
+
+p{
+    color:darkblue                                                    
+    background-color aquamarine;
+}
+
+

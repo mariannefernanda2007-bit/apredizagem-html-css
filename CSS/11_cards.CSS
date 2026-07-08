@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Google Sans Flex", sans-serif;
+    color: #656565;
+    background-color: #eccdcd;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 1px 2px 3px #cccaca;
+    padding: 2px;
+}
+
+.deck{
+    
+    display: flex;
+    gap: 100px;
+}
+
+
+.card{
+    background-color: #fffcfc;
+    border-radius: 0px;
+    box-shadow: 1px 2px 3px #DDDD;
+    width: 400px;
+}
+
+
+
+.vard-titulo{
+    margin: 0px;
+    margin-bottom: 15px;
+    margin-top: -2px;
+}
+
+.card-botao{
+    width: 100px;
+    background-color: #1e85f7;
+    border-radius: 20px;
+    color: #FFFFFF;
+    border: none;
+    padding: 7px;
+}
+
+
+.capsula{
+    background-color: #F3DDF2;
+    color: #bb0e9b;
+    width: fit-content;
+    padding: 10px 20px;
+    font-size: 10px;
+    border-radius: 20px;
+    border: 2px solid #d8a8cf ;
+}
+
+.card-corpo{
+    padding: 20px;
+    padding-top: 0;
+}
+
+.card-imagem{
+    width: 400px ;
+    border-radius: 10px 10px;
+    height: 50%;
+}

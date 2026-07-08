@@ -1,0 +1,14 @@
+.anotacoes{
+    color: aliceblue;/*Muda a cor da letra*/
+    font-size: 25px;/*muda o Tamanho da letra*/
+    background-color: aqua;/*Muda a cor do Fundo*/
+    text-align: center;/*centraliza o texto na Tela*/
+    width: 300px;/*Muda a Largura/Tamanho das coisas*/
+    margin: 20px;/*Aumenta o espaço/ por Fora*/
+    padding: 20px;/* Aumenta o Espaço/ Por dentro*/
+    border-radius: 10px;/*Bordas arredondadas*/
+    border: 1px solid rgb(72, 194, 216);/*cria ima borda*/
+    border: none;/*Remove a Borda*/
+    box-shadow: 1px 2px 3px #b96a6a; /* Sombra */
+    font-weight: bold peso da fonte;
+}

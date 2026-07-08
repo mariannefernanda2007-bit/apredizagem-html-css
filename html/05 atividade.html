@@ -1,0 +1,60 @@
+        <h1>cadastro de usuário</h1>
+        <h2> <strong>informações pessoais</strong> </h2>
+        <form>
+
+        <p>Nome completo:</p>
+        <input required minlength="10"/> 
+    
+        <p>E-mail:</p>
+        <input required minlength="3"/> 
+
+        <p>Senha:</p>
+        <input type="password" name="senha">
+
+        <p>Data de Nascimento:</p>
+        <input type="date">
+
+        <p>Interesses:</p>
+         
+        
+        <input type="checkbox"> programação
+        <br/>
+        <input type="checkbox"> design
+        <br/>    
+        <input type="checkbox"> análise de dados   
+        <br/>
+
+        <h2> <strong>local de entrega</strong> </h2> 
+
+        <p>CEP</p>
+        <input required minlength="3"> 
+
+        <p>endereço completo:</p>
+        <input placeholder="rua, número e bairro" size="50">
+
+        <p>Cidade:</p>
+        <label for="cidade">Cidade:</label>
+        <select id="cidade" name="cidade">
+        <option value="" disabled selected>Selecione uma cidade</option>
+        <option value="sao-carlos">São Carlos</option>
+        <option value="campinas">Campinas</option>
+        <option value="sao-paulo">araraquara</option>
+        </select>
+
+        <h2>preferencia</h2>
+
+        <p>tipo de entrega:</p>
+        
+        <input type="radio" id="cor-vermelha" name="cor" value="vermelho"> PAC
+        <br/>
+        <input type="radio" id="cor-vermelha" name="cor" value="vermelho"> SEDEX
+        <br/>
+        <input type="radio" id="cor-vermelha" name="cor" value="vermelho"> CORREIO
+        <br/>
+          
+        <p>observações</p>
+        <textarea id="observações" name="observações" rows="6" cols="40"></textarea>
+        <br/>
+        <br/>
+        <button>enviar</button>
+        
